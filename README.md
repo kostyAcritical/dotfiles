@@ -1,1 +1,1 @@
-# dotfiles
+# KostyAcritical's dotfiles
